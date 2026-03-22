@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The Cozy Podcast</title>
+    <link>https://raytiley.github.io/eowyns-cozy-podcast/</link>
+    <description>Eowyn gets cozy and reads you some of her favorite stories.</description>
+    <language>en-us</language>
+    <atom:link href="https://raytiley.github.io/eowyns-cozy-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <itunes:author>Eowyn</itunes:author>
+    <itunes:summary>Eowyn gets cozy and reads you some of her favorite stories.</itunes:summary>
+    <itunes:image href="https://raytiley.github.io/eowyns-cozy-podcast/artwork.png"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Kids &amp; Family"/>
+    <image>
+      <url>https://raytiley.github.io/eowyns-cozy-podcast/artwork.png</url>
+      <title>The Cozy Podcast</title>
+      <link>https://raytiley.github.io/eowyns-cozy-podcast/</link>
+    </image>
+
+    <item>
+      <title>Episode 1</title>
+      <description>Eowyn reads you a cozy story.</description>
+      <enclosure url="https://raytiley.github.io/eowyns-cozy-podcast/episodes/episode-1.mp3" length="12096492" type="audio/mpeg"/>
+      <guid isPermaLink="false">cozy-ep-1</guid>
+      <pubDate>Sun, 22 Mar 2026 12:00:00 -0400</pubDate>
+      <itunes:author>Eowyn</itunes:author>
+      <itunes:duration>08:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>

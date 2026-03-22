@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Cozy Podcast</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="alternate" type="application/rss+xml" title="The Cozy Podcast" href="feed.xml">
+</head>
+<body>
+  <main>
+    <div class="card">
+      <img src="artwork.png" alt="The Cozy Podcast artwork" class="artwork">
+      <h1>The Cozy Podcast</h1>
+      <p class="description">Eowyn gets cozy and reads you some of her favorite stories.</p>
+
+      <div class="episodes">
+        <h2>Episodes</h2>
+
+        <div class="episode">
+          <h3>Episode 1</h3>
+          <audio controls preload="metadata">
+            <source src="episodes/episode-1.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+          </audio>
+        </div>
+      </div>
+
+      <footer>
+        <p>Want to subscribe in your podcast app? Add this feed URL:</p>
+        <code class="feed-url">https://raytiley.github.io/eowyns-cozy-podcast/feed.xml</code>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
